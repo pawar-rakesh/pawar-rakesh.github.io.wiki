@@ -1,4 +1,3 @@
-Welcome to the pawar-rakesh.github.io wiki!
 
 Welcome to my homepage!
 
